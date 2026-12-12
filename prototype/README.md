@@ -1,6 +1,6 @@
 # Wirusik — prototyp
 
-Grywalny prototyp w przeglądarce (HTML5 Canvas, czysty JS, bez zależności). Projekt gry: `../docs/GDD-Wirusik.md`.
+Grywalny prototyp w przeglądarce (HTML5 Canvas, czysty JS, bez zależności). Styl: pixel-art — gra rysuje do bufora 130×282 px i skaluje go bez wygładzania; własny font 3×5 z polskimi znakami, ręcznie rysowane ikony 12×12, ograniczona paleta, dithering zamiast rozmytych poświat. Projekt gry: `../docs/GDD-Wirusik.md`.
 
 **Uruchomienie:** otwórz `index.html` w przeglądarce (najlepiej w widoku telefonu w narzędziach deweloperskich) albo na telefonie.
 
